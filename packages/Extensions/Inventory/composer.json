@@ -1,0 +1,25 @@
+{
+    "name": "trendy/laravel-inventory",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Mohamad Kabalan",
+            "email": "mkabalane@gmail.com"
+        }
+    ],
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "Extensions\\Inventory\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Extensions\\Inventory\\Providers\\InventoryServiceProvider"
+            ],
+            "aliases": {}
+        }
+    },
+    "minimum-stability": "dev"
+}

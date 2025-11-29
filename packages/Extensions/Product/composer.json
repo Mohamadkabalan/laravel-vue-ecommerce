@@ -1,0 +1,27 @@
+{
+    "name": "trendy/laravel-product",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Mohamad Kabalan",
+            "email": "mkabalane@gmail.com"
+        }
+    ],
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "Extensions\\Product\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Extensions\\Product\\Providers\\ProductServiceProvider"
+            ],
+            "aliases": {
+                "Bouncer": "Extensions\\Product\\Facades\\Bouncer"
+            }
+        }
+    },
+    "minimum-stability": "dev"
+}

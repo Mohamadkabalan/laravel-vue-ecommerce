@@ -1,0 +1,26 @@
+{
+    "name": "trendy/laravel-customer",
+    "description": "Customers Package for themeing and various features for customers",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Trendy",
+            "email": "mkabalane@gmail.com"
+        }
+    ],
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "Extensions\\Customer\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Extensions\\Customer\\Providers\\CustomerServiceProvider"
+            ],
+            "aliases": {}
+        }
+    },
+    "minimum-stability": "dev"
+}

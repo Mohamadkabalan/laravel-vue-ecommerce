@@ -1,0 +1,26 @@
+{
+    "name": "trendy/laravel-social-login",
+    "description": "Shipping Package for Shipping Method",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "rahulshukla-extensions",
+            "email": "rahulshukla.symfony517@extensions.com"
+        }
+    ],
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "Extensions\\SocialLogin\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Extensions\\SocialLogin\\Providers\\SocialLoginServiceProvider"
+            ],
+            "aliases": {}
+        }
+    },
+    "minimum-stability": "dev"
+}

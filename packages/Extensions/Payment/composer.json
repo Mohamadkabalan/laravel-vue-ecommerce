@@ -1,0 +1,27 @@
+{
+    "name": "trendy/laravel-payment",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Mohamad Kabalan",
+            "email": "mkabalane@gmail.com"
+        }
+    ],
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "Extensions\\Payment\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Extensions\\Payment\\Providers\\PaymentServiceProvider"
+            ],
+            "aliases": {
+                "Bouncer": "Extensions\\Payment\\Facades\\Bouncer"
+            }
+        }
+    },
+    "minimum-stability": "dev"
+}

@@ -1,0 +1,24 @@
+{
+    "name": "trendy/laravel-checkout",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "trendy",
+            "email": "mkabalane@gmail.com"
+        }
+    ],
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "Extensions\\Checkout\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Extensions\\Checkout\\Providers\\CheckoutServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev"
+}

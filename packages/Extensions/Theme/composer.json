@@ -1,0 +1,25 @@
+{
+    "name": "trendy/laravel-theme",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Mohamad Kabalan",
+            "email": "mkabalane@gmail.com"
+        }
+    ],
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "Extensions\\Theme\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Extensions\\Theme\\Providers\\ThemeServiceProvider"
+            ],
+            "aliases": {}
+        }
+    },
+    "minimum-stability": "dev"
+}

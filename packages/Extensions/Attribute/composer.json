@@ -1,0 +1,27 @@
+{
+    "name": "trendy/laravel-attribute",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Mohamad Kabalan",
+            "email": "mkabalane@gmail.com"
+        }
+    ],
+    "require": {
+        "trendy/laravel-core": "dev-master"
+    },
+    "autoload": {
+        "psr-4": {
+            "Extensions\\Attribute\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Extensions\\Attribute\\Providers\\AttributeServiceProvider"
+            ],
+            "aliases": { }
+        }
+    },
+    "minimum-stability": "dev"
+}

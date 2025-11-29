@@ -1,0 +1,26 @@
+{
+    "name": "trendy/laravel-tax",
+    "license": "MIT",
+    "description" : "Tax package for store front and customers",
+    "authors": [
+        {
+            "name": "Trendy",
+            "email": "mkabalane@gmail.com"
+        }
+    ],
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "Extensions\\Tax\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Extensions\\Tax\\Providers\\TaxServiceProvider"
+            ],
+            "aliases": {}
+        }
+    },
+    "minimum-stability": "dev"
+}

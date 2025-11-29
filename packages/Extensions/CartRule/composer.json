@@ -1,0 +1,28 @@
+{
+    "name": "trendy/laravel-cart-rule",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Mohamad Kabalan",
+            "email": "mkabalane@gmail.com"
+        }
+    ],
+    "require": {
+        "trendy/laravel-core": "dev-master",
+        "trendy/laravel-rule": "dev-master"
+    },
+    "autoload": {
+        "psr-4": {
+            "Extensions\\CartRule\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Extensions\\CartRule\\Providers\\CartRuleServiceProvider"
+            ],
+            "aliases": {}
+        }
+    },
+    "minimum-stability": "dev"
+}
