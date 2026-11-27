@@ -1,31 +1,31 @@
+# Trendy
 
-# **Trendy – Getting Started**
+A Laravel + Vue e-commerce platform with a storefront, an admin panel, multi-channel and multi-locale catalogues, cart and catalogue price rules, booking products, checkout with PayPal, inventory, GDPR tools, import/export, and AI-assisted content (MagicAI).
 
-Follow the steps below to install and run the Trendy application.
+> **Trendy is a rebranded distribution of [Bagisto](https://github.com/bagisto/bagisto) v2.3.8 by [Webkul](https://webkul.com)**, released under the MIT License. The original copyright notice is kept in [LICENSE](LICENSE). All core functionality comes from Bagisto.
 
----
+## Changes from Bagisto
 
-## 🚀 **Installation**
+- Rebranded the application, installer and console commands as Trendy (`php artisan trendy:install`, `trendy:version`).
+- Renamed the package namespace from `Webkul\` to `Extensions\` (`packages/Extensions/*`) and the image-cache package to `trendy/image-cache`.
 
-Run the Trendy installer:
+## Requirements
 
-```bash
-php artisan trendy:install
-```
+PHP 8.2+ with `calendar`, `curl`, `intl`, `mbstring`, `openssl`, `pdo_mysql` and `tokenizer`; MySQL 8 or MariaDB; Composer; Node.js for the theme assets.
 
----
-
-## ▶️ **Start the Development Server**
-
-Start the Laravel local server:
+## Getting started
 
 ```bash
-php artisan serve
+composer install
+php artisan trendy:install   # creates .env, runs migrations and seeds, creates the admin user
+php artisan serve            # http://127.0.0.1:8000, admin at /admin
 ```
 
-Your application will be available at:
+## Packages
 
-```
-http://127.0.0.1:8000
-```
+`packages/Extensions/` contains one Laravel package per domain:
+Admin, Attribute, BookingProduct, CMS, CartRule, CatalogRule, Category, Checkout, Core, Customer, DataGrid, DataTransfer, DebugBar, FPC, GDPR, Installer, Inventory, MagicAI, Marketing, Notification, Payment, Paypal, Product, Rule, Sales, Shipping, Shop, Sitemap, SocialLogin, SocialShare, Tax, Theme and User.
 
+## License
+
+MIT. Bagisto © 2010-2025 Webkul Software; see [LICENSE](LICENSE).
