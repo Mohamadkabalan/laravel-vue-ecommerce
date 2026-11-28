@@ -2,12 +2,8 @@
 
 A Laravel + Vue e-commerce platform with a storefront, an admin panel, multi-channel and multi-locale catalogues, cart and catalogue price rules, booking products, checkout with PayPal, inventory, GDPR tools, import/export, and AI-assisted content (MagicAI).
 
-> **Trendy is a rebranded distribution of [Bagisto](https://github.com/bagisto/bagisto) v2.3.8 by [Webkul](https://webkul.com)**, released under the MIT License. The original copyright notice is kept in [LICENSE](LICENSE). All core functionality comes from Bagisto.
+> **Developed and Designed By Mohamad Kabalan**.
 
-## Changes from Bagisto
-
-- Rebranded the application, installer and console commands as Trendy (`php artisan trendy:install`, `trendy:version`).
-- Renamed the package namespace from `Webkul\` to `Extensions\` (`packages/Extensions/*`) and the image-cache package to `trendy/image-cache`.
 
 ## Requirements
 
@@ -28,4 +24,4 @@ Admin, Attribute, BookingProduct, CMS, CartRule, CatalogRule, Category, Checkout
 
 ## License
 
-MIT. Bagisto © 2010-2025 Webkul Software; see [LICENSE](LICENSE).
+MIT.  © 2010-2025 Software.
